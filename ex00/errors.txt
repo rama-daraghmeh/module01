@@ -1,0 +1,32 @@
+
+MISTAKE 1
+- What the AI says:
+The AI claims that all private-sector employees under 35 are eligible for the Young Traveller Grant.
+
+- What the portal says (section §2):
+The portal states: "Young people under 30 in an apprenticeship or vocational training."
+Applicants must also be enrolled in a training centre or have an ongoing apprenticeship contract.
+
+- How I found out:
+I compared the AI's answer with section §2 of the Official Benefits Portal. The age limit and eligibility conditions are different from what the AI claimed.
+
+MISTAKE 2
+- What the AI says:
+The AI claims that families with two dependent children can receive the Large Family Bonus.
+
+- What the portal says (section §3):
+The portal states: "Families with at least 3 dependent children, the youngest born less than 2 years ago (or expected)."
+
+- How I found out:
+I checked section §3 of the Official Benefits Portal and compared its conditions with the household information. The family has only two children, aged 9 and 6, so it does not meet the requirements.
+
+MISTAKE 3
+- What the AI says:
+The AI claims that a Family Mobility tax credit exists, offering 25% of moving costs up to €2,000.
+
+- What the portal says (section: end of page):
+The portal states: "No other moving benefit is currently offered by the organisations of the Galactic Union."
+
+- How I found out:
+I searched all the benefits listed on the Official Benefits Portal and checked the tax-related section. There is no Family Mobility tax credit listed. The portal also confirms that no other moving benefits are currently offered.
+

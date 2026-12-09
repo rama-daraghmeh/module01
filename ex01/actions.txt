@@ -1,0 +1,14 @@
+
+Action                                      | Owner                 | Deadline
+------------------------------------------- |-----------------------|------------------------------
+Send matt brass renders of the 3 lamps.     |Sofia Reyes           | Within 5 days
+Produce 3 matt brass prototypes.           | Thomas Petit          | In 10 days
+Confirm final order quantity with Helena. | You (Project Manager) | Within 6 days
+Confirm exact number of globes.            | You (Project Manager) | Within 6 days
+Book transport for the glass globes.       | Aiko Nguyen           | Within 6 days
+Deliver 1,500 glass globes to Light City.  | Kofi Mensah           | In 23 days
+Prepare packaging with the new logo and   | Sofia Reyes           | Before printing
+obtain Helena's approval.                  | You (Project Manager)| 
+Send AUBE status update to Marek.         | You (Project Manager) | In 3 days, before 9 AM
+Call Helena to confirm quantities.         | You (Project Manager) | In the next few days
+
